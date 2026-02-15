@@ -1,0 +1,6 @@
+function sum(a,b) {
+  if(typeof a !== 'number' && typeof b !== 'number') {
+    throw('必须传两个数字才能相加');
+  }
+  return a + b;
+}
